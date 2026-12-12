@@ -1,0 +1,15 @@
+# Compiled C++ executables
+*.exe
+*.out
+a.out
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+
+# Competitive Programming Helper
+.cph/
